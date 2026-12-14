@@ -1,0 +1,8 @@
+# @category Streaming Client
+
+
+# @sources https://formulae.brew.sh/cask/moonlight#default
+# @references https://moonlight-stream.org/
+cask "moonlight"
+
+
