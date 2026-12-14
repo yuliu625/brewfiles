@@ -1,0 +1,8 @@
+# @category Remote Desktop
+
+
+# @sources https://formulae.brew.sh/cask/rustdesk#default
+# @references https://rustdesk.com/
+cask "rustdesk"
+
+
