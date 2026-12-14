@@ -1,0 +1,12 @@
+# @category Shells
+
+
+# @sources https://formulae.brew.sh/formula/fish#default
+# @references https://fishshell.com/
+brew "fish"
+
+# @sources https://formulae.brew.sh/formula/nushell#default
+# @references https://formulae.brew.sh/formula/nushell#default
+brew "nushell"
+
+
